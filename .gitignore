@@ -1,0 +1,16 @@
+node_modules
+<<<<<<< HEAD
+
+# Next.js
+.next/
+out/
+
+# Tauri
+src-tauri/target/
+src-tauri/icons/
+
+# OS
+.DS_Store
+Thumbs.db
+=======
+>>>>>>> b3f8b29bf8b75072f51abb49124b7f76f126ff2e
